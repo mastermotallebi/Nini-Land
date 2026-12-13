@@ -1,0 +1,8 @@
+{
+  "name": "نی نی لند اصفهان",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نی نی لند اصفهان—فروش انواع لوازم سیسمونی، پوشاک نوزاد",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

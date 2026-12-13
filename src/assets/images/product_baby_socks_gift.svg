@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="32" fill="#F7F5F0"/>
+  <ellipse cx="200" cy="336" rx="125" ry="16" fill="#E3DFD5"/>
+  <!-- Luxury Gift Box -->
+  <rect x="78" y="138" width="244" height="184" rx="22" fill="#FFFFFF" stroke="#D7D0C3" stroke-width="4"/>
+  <rect x="70" y="110" width="260" height="42" rx="14" fill="#EFECE4" stroke="#D7D0C3" stroke-width="4"/>
+  <!-- Ribbon -->
+  <rect x="186" y="110" width="28" height="212" fill="#43626D"/>
+  <path d="M200 110C172 78 142 84 148 106C152 118 178 114 200 110Z" fill="#43626D"/>
+  <path d="M200 110C228 78 258 84 252 106C248 118 222 114 200 110Z" fill="#43626D"/>
+  <!-- Baby Bootie / Sock Peek -->
+  <path d="M114 218C114 204 126 192 140 192H158C166 192 172 198 172 206V250C172 266 160 278 144 278H126C116 278 110 270 110 260C110 250 118 242 128 242H134V218H114Z" fill="#DFD9CD" stroke="#C5B091" stroke-width="3"/>
+  <path d="M238 206C238 198 244 192 252 192H270C284 192 296 204 296 218H276V242H282C292 242 300 250 300 260C300 270 294 278 284 278H266C250 278 238 266 238 250V206Z" fill="#8AA29E" stroke="#6E8682" stroke-width="3"/>
+  <!-- Gift Tag -->
+  <rect x="234" y="156" width="52" height="24" rx="6" fill="#F7F5F0" stroke="#C5B091" stroke-width="2"/>
+  <line x1="244" y1="168" x2="276" y2="168" stroke="#7C6A52" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

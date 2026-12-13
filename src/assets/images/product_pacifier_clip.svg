@@ -1,0 +1,18 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="32" fill="#F7F5F0"/>
+  <ellipse cx="200" cy="332" rx="110" ry="15" fill="#E3DFD5"/>
+  <!-- Wooden Clip -->
+  <circle cx="114" cy="116" r="28" fill="#C5A379" stroke="#9C7A52" stroke-width="4"/>
+  <circle cx="114" cy="116" r="14" fill="#DFC49E"/>
+  <!-- Silicone & Beechwood Beads -->
+  <circle cx="144" cy="148" r="16" fill="#43626D"/>
+  <circle cx="170" cy="176" r="16" fill="#EFECE4" stroke="#D2CBC0" stroke-width="3"/>
+  <circle cx="196" cy="204" r="16" fill="#8AA29E"/>
+  <circle cx="222" cy="232" r="16" fill="#C5A379"/>
+  <circle cx="248" cy="260" r="14" fill="#43626D"/>
+  <!-- Teether Ring -->
+  <circle cx="286" cy="276" r="38" stroke="#9C7A52" stroke-width="14" fill="none"/>
+  <!-- Bunny Ears Silicone Topper -->
+  <path d="M276 238C268 212 276 196 286 196C296 196 298 218 288 238Z" fill="#DFD9CD" stroke="#B7AEA0" stroke-width="3"/>
+  <path d="M294 240C298 216 312 204 320 208C328 212 318 234 302 244Z" fill="#DFD9CD" stroke="#B7AEA0" stroke-width="3"/>
+</svg>

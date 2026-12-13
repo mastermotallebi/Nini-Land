@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="32" fill="#F7F5F0"/>
+  <ellipse cx="200" cy="322" rx="135" ry="18" fill="#E3DFD5"/>
+  <!-- Foldable Baby Bathtub -->
+  <path d="M68 188C68 176 78 166 90 166H310C322 166 332 176 332 188L310 286C306 302 292 312 276 312H124C108 312 94 302 90 286L68 188Z" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="4"/>
+  <!-- Tub Rim & Soft Mist Blue Liner -->
+  <rect x="60" y="156" width="280" height="22" rx="11" fill="#43626D"/>
+  <path d="M84 214H316L304 274C301 288 289 298 274 298H126C111 298 99 288 96 274L84 214Z" fill="#DCE6E9"/>
+  <!-- Folding Legs -->
+  <path d="M108 308L94 334M292 308L306 334" stroke="#7C6A52" stroke-width="10" stroke-linecap="round"/>
+  <!-- Hooded Towel & Bath Duck -->
+  <circle cx="152" cy="144" r="18" fill="#E6C26E"/>
+  <circle cx="164" cy="128" r="11" fill="#E6C26E"/>
+  <path d="M174 128L182 131L174 134Z" fill="#C97C4B"/>
+  <circle cx="167" cy="126" r="2" fill="#1B1E23"/>
+  <!-- Shampoo Bottle -->
+  <rect x="240" y="106" width="38" height="50" rx="10" fill="#EFECE4" stroke="#C5B091" stroke-width="3"/>
+  <rect x="252" y="92" width="14" height="14" rx="4" fill="#7C6A52"/>
+  <circle cx="259" cy="131" r="8" fill="#43626D" opacity="0.3"/>
+  <!-- Bubbles -->
+  <circle cx="206" cy="136" r="8" fill="#FFFFFF" stroke="#B7C8CE" stroke-width="2"/>
+  <circle cx="222" cy="120" r="5" fill="#FFFFFF" stroke="#B7C8CE" stroke-width="2"/>
+</svg>

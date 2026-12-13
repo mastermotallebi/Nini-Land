@@ -1,0 +1,19 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="32" fill="#F7F5F0"/>
+  <ellipse cx="200" cy="342" rx="115" ry="16" fill="#E3DFD5"/>
+  <!-- ISOFIX Base -->
+  <rect x="108" y="294" width="184" height="36" rx="12" fill="#22262B"/>
+  <rect x="132" y="304" width="44" height="12" rx="4" fill="#43626D"/>
+  <!-- Car Seat Outer Shell -->
+  <path d="M116 96C116 74 134 56 156 56H226C254 56 276 78 276 106V230L296 254C302 262 302 274 294 282C286 290 274 294 260 294H142C124 294 110 280 110 262V120L116 96Z" fill="#323840"/>
+  <!-- Cushioned Inner Seat -->
+  <path d="M138 112C138 96 150 84 166 84H224C240 84 252 96 252 112V226L278 258C280 264 276 274 264 274H152C140 274 134 264 134 252V112H138Z" fill="#DFD9CD"/>
+  <!-- Headrest Cushion -->
+  <rect x="152" y="92" width="84" height="58" rx="18" fill="#43626D"/>
+  <!-- 5-Point Safety Harness -->
+  <path d="M168 152L194 222M222 152L194 222" stroke="#22262B" stroke-width="10" stroke-linecap="round"/>
+  <rect x="180" y="208" width="28" height="24" rx="6" fill="#1B1E23"/>
+  <circle cx="194" cy="220" r="5" fill="#C97C4B"/>
+  <!-- Side Impact Cushion -->
+  <rect x="96" y="138" width="24" height="84" rx="12" fill="#43626D"/>
+</svg>

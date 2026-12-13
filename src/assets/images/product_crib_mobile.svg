@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="32" fill="#F7F5F0"/>
+  <ellipse cx="200" cy="340" rx="110" ry="16" fill="#E3DFD5"/>
+  <!-- Wooden Crib Mobile Arm -->
+  <path d="M105 330V115C105 88 127 66 154 66H212C225 66 236 77 236 90V116" stroke="#A68A64" stroke-width="14" stroke-linecap="round"/>
+  <rect x="82" y="308" width="46" height="28" rx="8" fill="#7C6A52"/>
+  <!-- Ring -->
+  <ellipse cx="236" cy="134" rx="76" ry="14" stroke="#C5B091" stroke-width="8" fill="#EFECE4"/>
+  <circle cx="236" cy="116" r="10" fill="#43626D"/>
+  <!-- Hanging Strings & Felt Shapes -->
+  <line x1="176" y1="140" x2="176" y2="210" stroke="#9EA9AF" stroke-width="2" stroke-dasharray="3 3"/>
+  <line x1="216" y1="146" x2="216" y2="236" stroke="#9EA9AF" stroke-width="2" stroke-dasharray="3 3"/>
+  <line x1="256" y1="146" x2="256" y2="220" stroke="#9EA9AF" stroke-width="2" stroke-dasharray="3 3"/>
+  <line x1="296" y1="140" x2="296" y2="202" stroke="#9EA9AF" stroke-width="2" stroke-dasharray="3 3"/>
+  <!-- Cloud -->
+  <path d="M150 226C142 226 136 220 136 212C136 205 141 199 148 198C151 189 160 183 170 183C182 183 192 192 193 203C199 204 204 210 204 216C204 222 199 226 192 226H150Z" fill="#FFFFFF" stroke="#D7D0C3" stroke-width="3"/>
+  <!-- Moon -->
+  <path d="M225 224C212 224 202 234 202 247C202 260 212 270 225 270C231 270 236 268 240 264C231 264 223 256 223 247C223 238 231 230 240 230C236 226 231 224 225 224Z" fill="#D4AF6A"/>
+  <!-- Star -->
+  <path d="M256 212L262 225L276 227L266 237L268 251L256 244L244 251L246 237L236 227L250 225L256 212Z" fill="#43626D"/>
+  <!-- Soft Sage Ball -->
+  <circle cx="296" cy="212" r="18" fill="#8AA29E"/>
+  <circle cx="291" cy="206" r="5" fill="#A9BEB9"/>
+</svg>
